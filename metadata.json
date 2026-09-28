@@ -1,0 +1,6 @@
+{
+  "name": "MovieUp",
+  "description": "Futuristic, cinematic premium movie-ticket booking experience.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
